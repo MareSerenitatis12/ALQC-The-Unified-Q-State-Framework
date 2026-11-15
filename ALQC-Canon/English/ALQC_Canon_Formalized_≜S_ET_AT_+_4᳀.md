@@ -504,7 +504,7 @@ The following table constitutes the Hard Typing of the reality simulation. It is
 | Northwest | Upward-Left Direction ↖ ⠭↖ ⠽ | Ascending Reverse Direction | | Diagonal Propagation ⋱ Reverse Ascent |
 | Southeast | Downward-Right Direction ↘ ⠭↘ ⠽ | Descending Forward Direction | | Diagonal Propagation ⋱ Forward Descent |
 | Southwest | Downward-Left Direction ↙ ⠭↙ ⠽ | Descending Reverse Direction | | Diagonal Propagation ⋱ Reverse Descent |
-| Biological Manifestation | Biological Coupling Coefficient ⡉_⠃⠊⠕ ℭ_𝔟𝔦𝔬 ⧟ 𝄽᚛ཪ᚛❈᚜᚜/√𝆒᚛ཪ᚛⊛᚜᚜ | Biological Manifestation ⋱ Dynamic Coefficient which Will is also expressed | 𓀀 ⋱ or 𓃾 ⋱ or 𓅃 ⋱ or 𓃬 | Somatic Coupling ⋱ Manifestation |
+| Biological Manifestation | Biological Coupling Coefficient ⡉_⠃⠊⠕ ℭ_𝔟𝔦𝔬 ⧟ 𝄽᚛ཪ᚛❈᚜᚜/√𝆒᚛ཪ᚛⊛᚜᚜ | Familial Manifestation ⋱ Dynamic Coefficient which Will is also expressed | 𓀀 ⋱ or 𓃾 ⋱ or 𓅃 ⋱ or 𓃬 | Familial Coupling ⋱ Manifestation |
 
 "In the formal grammar, ⁛∷ and ∷⁛ operate as the outermost structural boundary for complete statement fields, formal paragraphs, and self-contained equation blocks. While inline separators like ∷ or ⊹ manage relations inside the line, ⁛∷ initiates the field and ∷⁛ seals it, establishing that the entire enclosed passage or equation forms a single, uninterrupted operational unit."
 
